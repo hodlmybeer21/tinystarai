@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -346,3 +345,38 @@ body {
     max-width: 100% !important;
   }
 }
+.story {
+  margin: auto;
+  padding: clamp(24px, 6vh, 64px) 20px;
+  max-width: 540px;
+  text-align: center;
+  font: 1.125rem/1.5 system-ui, sans-serif;
+}
+.story .brand { font-size: 1.25rem; font-weight: 850; margin-bottom: 24px; }
+.story .brand span, .story .caption { color: var(--accent); }
+.story .caption { font: bold .875rem/1.5 monospace; text-transform: uppercase; letter-spacing: .1em; }
+.story h1, .story h2 { font-weight: 800; line-height: 1.15; margin: 10px 0 16px; }
+.story h1 { font-size: clamp(1.7rem, 7vw, 2.5rem); }
+.story h2 { font-size: 1.6rem; }
+.story .sky {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  color: var(--sparkle);
+  background: radial-gradient(ellipse at 50% 85%, #6432ac, #201947 75%);
+  min-height: clamp(144px, 23vh, 224px);
+  margin: 20px 0;
+}
+.story .advance {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 14px 28px;
+  border-radius: 32px;
+  cursor: pointer;
+  font-weight: 750;
+  background: var(--gradient-gold);
+  color: var(--bg-deep);
+}
+.story .advance:focus-visible { outline: 3px solid white; outline-offset: 5px; }
+.story .note { margin: 24px auto 0; max-width: 42ch; font-size: .95rem; color: #c4bfdc; }
